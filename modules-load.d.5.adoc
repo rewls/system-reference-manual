@@ -1,0 +1,5 @@
+= modules-load.d(5)
+
+* 부팅시 로드되는 모듈 설정
+* `/etc/modules-load.d/*.conf`: 로컬 관리자 위한 위치
+* 파일에 커널 모듈 이름 작성
