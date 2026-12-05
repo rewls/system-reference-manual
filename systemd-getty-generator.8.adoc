@@ -1,0 +1,3 @@
+= systemd-getty-generator(8)
+
+* 알아서 `serial-getty@.service` instance를 만든다.
