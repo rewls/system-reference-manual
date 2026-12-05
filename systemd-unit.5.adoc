@@ -1,0 +1,10 @@
+= systemd.unit(5)
+
+* unit(`*.service`) 설정
+* 텍스트 파일
+* `*.wants/`: 의존 unit
+
+'''
+
+* unit 이름 뒤 @를 붙이면 template이 된다.
+* @ 뒤에 instance 이름을 넣어 template을 기반으로 instance를 만들 수 있다.
